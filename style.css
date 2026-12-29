@@ -3,6 +3,7 @@
 }
 
 body {
+  background: #111816;
   margin: 0;
   min-height: 100vh;
   display: grid;
@@ -94,3 +95,40 @@ button:focus-visible {
 .wide {
   grid-column: span 2;
 }
+.theme-toggle {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 14px;
+}
+
+/* Light mode */
+.light {
+  background: #e8ecea;
+}
+
+.light .calculator {
+  background: #ffffff;
+}
+
+.light .display {
+  color: #1f2a28;
+}
+
+.light .history {
+  color: #52645f;
+}
+
+.light button:not(.operator):not(.equals) {
+  background: #dde5e2;
+  color: #1f2a28;
+}
+
+.light button:focus-visible {
+  outline-color: #1f2a28;
+}
+const themeToggle = document.getElementById("theme-toggle");
+
+themeToggle.addEventListener("click", () => {
+  const isLight = document.body.classList.toggle("light");
+  themeToggle.textContent = isLight ? "Dark mode" : "Light mode";
+});
