@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <div class="display">
+      <div id="history" class="history"></div>
+      <div id="current" class="current" role="status">0</div>
+    </div>
+
+    <div class="keys">
+      <button type="button" class="utility" data-action="clear" aria-label="Clear">C</button>
+      <button type="button" class="utility" data-action="delete" aria-label="Delete last digit">⌫</button>
+      <button type="button" class="utility" data-action="percent" aria-label="Percent">%</button>
+      <button type="button" class="operator" data-operator="/" aria-label="Divide">÷</button>
+
+      <button type="button" data-digit="7">7</button>
+      <button type="button" data-digit="8">8</button>
+      <button type="button" data-digit="9">9</button>
+      <button type="button" class="operator" data-operator="*" aria-label="Multiply">×</button>
+
+      <button type="button" data-digit="4">4</button>
+      <button type="button" data-digit="5">5</button>
+      <button type="button" data-digit="6">6</button>
+      <button type="button" class="operator" data-operator="-" aria-label="Subtract">−</button>
+
+      <button type="button" data-digit="1">1</button>
+      <button type="button" data-digit="2">2</button>
+      <button type="button" data-digit="3">3</button>
+      <button type="button" class="operator" data-operator="+" aria-label="Add">+</button>
+
+      <button type="button" class="wide" data-digit="0">0</button>
+      <button type="button" data-action="decimal" aria-label="Decimal point">.</button>
+      <button type="button" class="equals" data-action="equals" aria-label="Equals">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
